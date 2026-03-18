@@ -1,0 +1,4 @@
+interface:
+  display_name: "Essay Writing"
+  short_description: "Plan manuscript structure and evidence packages"
+  default_prompt: "Use $essay-writing to analyze the Manuscript Preparation folder, create Draft Preparation/Essay.md, and prepare the evidence package without drafting the manuscript body."
